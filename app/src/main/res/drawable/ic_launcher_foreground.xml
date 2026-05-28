@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Official safety shield backdrop -->
+    <path
+        android:fillColor="#FF9933"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M 24,20 L 84,20 L 84,54 C 84,78 54,94 54,94 C 54,94 24,78 24,54 Z" />
+
+    <!-- Pure white inner shield mask -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 30,26 L 78,26 L 78,54 C 78,74 54,87 54,87 C 54,87 30,74 30,54 Z" />
+
+    <!-- Navy Blue stylized security letter F inside the shield -->
+    <path
+        android:fillColor="#1A365D"
+        android:pathData="M 46,38 H 68 V 44 H 54 V 50 H 64 V 56 H 54 V 72 H 46 Z" />
+</vector>

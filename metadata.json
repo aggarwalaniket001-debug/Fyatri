@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Fyatri",
+  "description": "Government pre-registration and safety assistance application for foreigners traveling to India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
